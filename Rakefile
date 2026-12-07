@@ -2,17 +2,42 @@ require "dotenv"
 Dotenv.load
 
 require "octokit"
+require "yaml"
 
 task default: :download_release_notes
 
 desc "Downloads latest release notes and creates news posts"
 task :download_release_notes do
-  client = Octokit::Client.new(access_token: ENV.fetch("GITHUB_ACCESS_TOKEN"))
   releases = client.releases("manyfold3d/manyfold")
   create_latest_release_file(releases.first)
   releases.each do |release|
     create_release_notes_file(release)
   end
+end
+
+desc "Finds tagged plugins and updates list"
+task :sync_plugin_list do
+  repos = client.search_repos("topic:manyfold-plugin")
+  plugins = repos[:items].map do |repo|
+    release = client.releases(repo.full_name).first
+    [
+      repo.full_name.tr("/","-"),
+      {
+        "name" => repo.name,
+        "creator" => repo.owner.login,
+        "summary" => repo.description,
+        "source_link" => repo.html_url,
+        "version" => release&.name,
+        "download_link" => release&.zipball_url || "#{repo.html_url}/archive/refs/heads/#{repo.default_branch}.zip",
+        "release_date" => release&.published_at,
+      }.compact
+    ]
+  end.to_h
+  File.open("_data/plugins.yml", "w") { |f| f.write plugins.sort_by{ it[1]["name"] }.to_yaml }
+end
+
+def client
+  Octokit::Client.new(access_token: ENV.fetch("GITHUB_ACCESS_TOKEN"))
 end
 
 def create_latest_release_file(release)
