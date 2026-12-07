@@ -15,23 +15,26 @@ For information on how to configure your instance to run plugins, see the [admin
 		<th>Name</th>
 		<th>Summary</th>
 		<th>Version</th>
-		<th>Released</th>
-		<th></th>
+		<th style="min-width: 3rem"></th>
 	</tr>
 	{% for plugin in site.data.plugins %}
 		<tr id="{{ plugin[0] }}">
 			<td>
 				<a href="{{ plugin[1].download_link }}" download>
 					{{ plugin[1].name }}
-				</a>
+				</a><br>
+				<small>by <em>{{ plugin[1].creator }}</em></small>
 			</td>
 			<td>{{ plugin[1].summary }}</td>
-			<td>{{ plugin[1].version }}</td>
-			<td>{{ plugin[1].release_date }}</td>
 			<td>
+			  {{ plugin[1].version }}<br>
+				<small><em>{{ plugin[1].release_date | date: "%Y-%m-%d" }}</em></small>
+			</td>
+			<td style="min-width: 0">
 				<a href="{{ plugin[1].download_link }}" title="Download" download>
 					<img src="/images/cloud-download.svg" role="presentation">
 				</a>
+				<br>
 				<a href="{{ plugin[1].source_link }}" title="Source code">
 					<img src="/images/file-earmark-code.svg" role="presentation">
 				</a>
