@@ -1,14 +1,92 @@
-open_local_files:
-  name: Open Local Files
-  summary: Open local files directly via file:// URLs
-  version: 0.1.1
-  release_date: 2026-07-01
-  source_link: https://github.com/manyfold3d/open_local_files
-  download_link: https://github.com/manyfold3d/open_local_files/archive/refs/tags/v0.1.1.zip
-manyfold_snapmaker_orca:
-  name: Snapmaker Orca
-  summary: Open STL files directly in Snapmaker Orca
-  version: 0.1.0
-  release_date: 2026-07-06
-  source_link: https://github.com/Piets/manyfold_snapmaker_orca
-  download_link: https://github.com/Piets/manyfold_snapmaker_orca/archive/refs/heads/main.zip
+---
+- - truffshuff-manydupes
+  - name: manydupes
+    creator: truffshuff
+    summary: Review duplicate file groups in Manyfold
+    source_link: https://github.com/truffshuff/manydupes
+    version: ManyDupes 0.11.3
+    download_link: https://api.github.com/repos/truffshuff/manydupes/zipball/v0.11.3
+    release_date: 2026-11-30 00:04:16.000000000 Z
+- - Uplinkpro-manyfold-printables
+  - name: manyfold-printables
+    creator: Uplinkpro
+    summary: Unofficial Printables.com URL importer for Manyfold, with full gallery
+      downloads and internal FlareSolverr support
+    source_link: https://github.com/Uplinkpro/manyfold-printables
+    version: Printables importer 0.2.0 (experimental)
+    download_link: https://api.github.com/repos/Uplinkpro/manyfold-printables/zipball/v0.2.0
+    release_date: 2026-09-25 01:53:20.000000000 Z
+- - dc-o-manyfold-xtool-plugin
+  - name: manyfold-xtool-plugin
+    creator: dc-o
+    summary: Plugin to add support for xTool Studio files
+    source_link: https://github.com/dc-o/manyfold-xtool-plugin
+    version: 0.2.1
+    download_link: https://api.github.com/repos/dc-o/manyfold-xtool-plugin/zipball/0.2.1
+    release_date: 2026-07-17 17:31:45.000000000 Z
+- - cmeister2-manyfold_cults3d
+  - name: manyfold_cults3d
+    creator: cmeister2
+    summary: Manyfold plugin to list Cults3D purchases and free downloads, link models,
+      and sync metadata and images.
+    source_link: https://github.com/cmeister2/manyfold_cults3d
+    version: 0.2.0
+    download_link: https://api.github.com/repos/cmeister2/manyfold_cults3d/zipball/0.2.0
+    release_date: 2026-10-02 12:13:58.000000000 Z
+- - cmeister2-manyfold_myminifactory
+  - name: manyfold_myminifactory
+    creator: cmeister2
+    summary: MyMiniFactory library and import plugin for Manyfold
+    source_link: https://github.com/cmeister2/manyfold_myminifactory
+    version: 0.3.0
+    download_link: https://api.github.com/repos/cmeister2/manyfold_myminifactory/zipball/0.3.0
+    release_date: 2026-10-02 12:53:19.000000000 Z
+- - cmeister2-manyfold_openscad
+  - name: manyfold_openscad
+    creator: cmeister2
+    summary: Browser OpenSCAD Customizer plugin for Manyfold
+    source_link: https://github.com/cmeister2/manyfold_openscad
+    version: 0.3.1
+    download_link: https://api.github.com/repos/cmeister2/manyfold_openscad/zipball/0.3.1
+    release_date: 2026-11-05 12:43:05.000000000 Z
+- - nxn94-manyfold_printables
+  - name: manyfold_printables
+    creator: nxn94
+    summary: A Manyfold plugin that adds Printables.com as an external site source,
+      the same way the built-in Thingiverse and Cults3D integrations work.
+    source_link: https://github.com/nxn94/manyfold_printables
+    download_link: https://github.com/nxn94/manyfold_printables/archive/refs/heads/main.zip
+- - cmeister2-manyfold_printables
+  - name: manyfold_printables
+    creator: cmeister2
+    summary: A Manyfold plugin for linking Printables models and syncing model and
+      creator metadata and images.
+    source_link: https://github.com/cmeister2/manyfold_printables
+    version: 0.1.2
+    download_link: https://api.github.com/repos/cmeister2/manyfold_printables/zipball/0.1.2
+    release_date: 2026-11-12 23:34:45.000000000 Z
+- - Piets-manyfold_snapmaker_orca
+  - name: manyfold_snapmaker_orca
+    creator: Piets
+    summary: Manyfold Plugin to open links directly in Snapmaker Orca
+    source_link: https://github.com/Piets/manyfold_snapmaker_orca
+    download_link: https://github.com/Piets/manyfold_snapmaker_orca/archive/refs/heads/main.zip
+- - cmeister2-manyfold_thumbnails
+  - name: manyfold_thumbnails
+    creator: cmeister2
+    summary: Manyfold thumbnail previews for .ipt, .iam, .lbrn, .lbrn2, .dwg, .dxf,
+      .f3d, .lys, .fcstd, .blend, .step, .iges, .brep, .xbf, .ifc, .usd, .usdz, .splat,
+      .spz, .pcd, .las, .laz, .bpf, .qi, .sbet, .csd, .slpk, .vtk, .vtkhdf, .nrrd,
+      .dcm, .ncdf, .exo and dozens more. Powered by Catwalk3D.
+    source_link: https://github.com/cmeister2/manyfold_thumbnails
+    version: 0.6.4
+    download_link: https://api.github.com/repos/cmeister2/manyfold_thumbnails/zipball/0.6.4
+    release_date: 2026-11-08 18:25:27.000000000 Z
+- - manyfold3d-open_local_files
+  - name: open_local_files
+    creator: manyfold3d
+    summary: Get direct file:// URLs for your models in Manyfold
+    source_link: https://github.com/manyfold3d/open_local_files
+    version: v0.1.1
+    download_link: https://api.github.com/repos/manyfold3d/open_local_files/zipball/v0.1.1
+    release_date: 2026-07-01 13:59:24.000000000 Z
