@@ -1,0 +1,31 @@
+
+name: Update releases
+
+on:
+  workflow_dispatch:
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - name: Set up Ruby
+        uses: ruby/setup-ruby@v1
+        with:
+          bundler-cache: true
+      - name: Run rake task
+        run: bundle exec rake download_release_notes
+        env:
+          GITHUB_ACCESS_TOKEN: "${{ secrets.MANYFOLD_WEBSITE_PAT }}"
+      - name: Open pull request with changes
+        uses: peter-evans/create-pull-request@v8
+        with:
+          token: "${{ secrets.MANYFOLD_WEBSITE_PAT }}"
+          commit-message: "Update releases"
+          branch: "update-releases"
+          labels: improvement
+          title: "Update releases"
+          delete-branch: true
+          add-paths:
+          - _posts
+          - _data/releases.yml
