@@ -26,6 +26,4 @@ jobs:
           labels: improvement
           title: "Update releases"
           delete-branch: true
-          add-paths:
-          - _posts
-          - _data/releases.yml
+          add-paths: _posts,_data/releases.yml
