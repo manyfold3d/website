@@ -1,14 +1,29 @@
 ---
-title: Plugins
+title: Plugins & Extras
 layout: page
 nav_order: 5
 ---
 
+## Tools
+
+Tools made by Manyfold users to help with their workflows:
+
+<table>
+	<tr>
+		<th>Name</th>
+		<th>Summary</th>
+	</tr>
+	<tr>
+	  <td><a href="https://github.com/DarkCeltic/Browser_uploader">Browser Uploader</a><br><small>by DarkCeltic</small></td>
+		<td>A browser extension for Chrome and Firefox that sends 3D models from supported model sites straight to your own Manyfold server.</td>
+	</tr>
+</table>
+
+## Plugins
+
 Plugins are optional extensions which add additional functionality to your Manyfold instance. Plugins can add elements to the user interface, add additional file types or API connections, and a lot more!
 
 For information on how to configure your instance to run plugins, see the [admin guide](/sysadmin/plugins), and to write your own, check out the [developer guide](/technology/plugins).
-
-## Available Plugins
 
 <table>
 	<tr>
