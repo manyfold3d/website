@@ -154,7 +154,7 @@ services:
       - SETGID
 
   postgres-server:
-    image: postgres:15
+    image: postgres:18
     volumes:
       - db_data:/var/lib/postgresql/data
     environment:
@@ -165,7 +165,7 @@ services:
       - manyfold
 
   redis-server:
-    image: redis:7
+    image: redis:8
     restart: unless-stopped
     networks:
       - manyfold
