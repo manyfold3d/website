@@ -38,9 +38,9 @@
     creator: cmeister2
     summary: MyMiniFactory library and import plugin for Manyfold
     source_link: https://github.com/cmeister2/manyfold_myminifactory
-    version: 0.3.0
-    download_link: https://api.github.com/repos/cmeister2/manyfold_myminifactory/zipball/0.3.0
-    release_date: 2026-10-02 12:53:19.000000000 Z
+    version: 0.3.1
+    download_link: https://api.github.com/repos/cmeister2/manyfold_myminifactory/zipball/0.3.1
+    release_date: 2026-12-16 12:46:14.000000000 Z
 - - cmeister2-manyfold_openscad
   - name: manyfold_openscad
     creator: cmeister2
@@ -71,6 +71,14 @@
     summary: Manyfold Plugin to open links directly in Snapmaker Orca
     source_link: https://github.com/Piets/manyfold_snapmaker_orca
     download_link: https://github.com/Piets/manyfold_snapmaker_orca/archive/refs/heads/main.zip
+- - ryantro-manyfold_solidcraft
+  - name: manyfold_solidcraft
+    creator: ryantro
+    summary: 'Manyfold plugin: index SolidCraft (.sc) design files, with thumbnails'
+    source_link: https://github.com/ryantro/manyfold_solidcraft
+    version: 0.2.0
+    download_link: https://api.github.com/repos/ryantro/manyfold_solidcraft/zipball/v0.2.0
+    release_date: 2026-12-15 03:02:19.000000000 Z
 - - cmeister2-manyfold_thumbnails
   - name: manyfold_thumbnails
     creator: cmeister2
@@ -79,9 +87,9 @@
       .spz, .pcd, .las, .laz, .bpf, .qi, .sbet, .csd, .slpk, .vtk, .vtkhdf, .nrrd,
       .dcm, .ncdf, .exo and dozens more. Powered by Catwalk3D.
     source_link: https://github.com/cmeister2/manyfold_thumbnails
-    version: 0.6.4
-    download_link: https://api.github.com/repos/cmeister2/manyfold_thumbnails/zipball/0.6.4
-    release_date: 2026-11-08 18:25:27.000000000 Z
+    version: 0.6.5
+    download_link: https://api.github.com/repos/cmeister2/manyfold_thumbnails/zipball/0.6.5
+    release_date: 2026-12-16 16:30:31.000000000 Z
 - - manyfold3d-open_local_files
   - name: open_local_files
     creator: manyfold3d
