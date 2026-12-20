@@ -87,9 +87,9 @@
       .spz, .pcd, .las, .laz, .bpf, .qi, .sbet, .csd, .slpk, .vtk, .vtkhdf, .nrrd,
       .dcm, .ncdf, .exo and dozens more. Powered by Catwalk3D.
     source_link: https://github.com/cmeister2/manyfold_thumbnails
-    version: 0.6.5
-    download_link: https://api.github.com/repos/cmeister2/manyfold_thumbnails/zipball/0.6.5
-    release_date: 2026-12-16 16:30:31.000000000 Z
+    version: 0.6.6
+    download_link: https://api.github.com/repos/cmeister2/manyfold_thumbnails/zipball/0.6.6
+    release_date: 2026-12-19 22:33:59.000000000 Z
 - - manyfold3d-open_local_files
   - name: open_local_files
     creator: manyfold3d
