@@ -4,9 +4,9 @@
     creator: truffshuff
     summary: Review duplicate file groups in Manyfold
     source_link: https://github.com/truffshuff/manydupes
-    version: ManyDupes 0.11.3
-    download_link: https://api.github.com/repos/truffshuff/manydupes/zipball/v0.11.3
-    release_date: 2026-11-30 00:04:16.000000000 Z
+    version: ManyDupes 0.16.0
+    download_link: https://api.github.com/repos/truffshuff/manydupes/zipball/v0.16.0
+    release_date: 2026-12-29 15:29:49.000000000 Z
 - - Uplinkpro-manyfold-printables
   - name: manyfold-printables
     creator: Uplinkpro
