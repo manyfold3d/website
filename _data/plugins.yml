@@ -33,6 +33,16 @@
     version: 0.2.0
     download_link: https://api.github.com/repos/cmeister2/manyfold_cults3d/zipball/0.2.0
     release_date: 2026-10-02 12:13:58.000000000 Z
+- - cmeister2-manyfold_importer
+  - name: manyfold_importer
+    creator: cmeister2
+    summary: Scan a single folder as a Manyfold model, or add files from a folder
+      or several ZIPs to an existing model. Keep the model's metadata and the folder
+      structure from Google Drive exports.
+    source_link: https://github.com/cmeister2/manyfold_importer
+    version: 0.1.0
+    download_link: https://api.github.com/repos/cmeister2/manyfold_importer/zipball/0.1.0
+    release_date: 2027-01-01 20:33:30.000000000 Z
 - - cmeister2-manyfold_myminifactory
   - name: manyfold_myminifactory
     creator: cmeister2
